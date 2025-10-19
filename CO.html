@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>Enter your weight and you will get your status</p>
+
+    <script>
+        var wt;
+        wt=window.prompt("Enter your weight ", 0);
+        document.writeln("Your weight is ", wt);
+        document.writeln("And you are ");
+        status=((wt>=85)?"Obese":"Fit");
+        document.writeln(status)
+    </script>
+</body>
+</html>

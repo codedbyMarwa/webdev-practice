@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hyperlinks and Hotspots</title>
+</head>
+<body>
+    <h1>Flowers:</h1>
+    <p>A flower, also known as a bloom or blossom,[1] is the reproductive structure found in flowering plants (plants of the division Angiospermae). Flowers consist of a combination of vegetative organs – sepals that enclose and protect the developing flower. Petals attract pollinators, and reproductive organs that produce gametophytes, which in flowering plants produce gametes. The male gametophytes, which produce sperm, are enclosed within pollen grains produced in the anthers. The female gametophytes are contained within the ovules produced in the ovary.[2][3] In some plants, multiple flowers occur singly on a pedicel (flower stalk), and some are arranged in a group (inflorescence) on a peduncle (inflorescence stalk)</p>
+    <br><br>
+    <h3><font size="6" color="darkblue">Rose Flower:</font></h3>
+    <p>For details about rose flower click on the link below</p>
+    <!--Link to another webpage-->
+    <a href="/rose.html" target="_blank">details of rose</a>
+    <br><br>
+    <p>for further details click on the link</p>
+    <!--Link to another website-->
+    <a href="https://en.wikipedia.org/wiki/Rose">details on flower</a>
+    <br><br>
+    <p>For Queries</p>
+    <!--Link to an email-->
+    <a href="mailto:mqasim.ums2005@gmail.com">Contact us</a>
+    <br><br>
+    <!--Hotspot-->
+    <img src="/flower.jpg" usemap="#imagemap" alt="Clickable Image">
+
+    <map name="imagemap">
+        <!-- Rectangle hotspot-->
+        <area shape="rect" coords="50,50,200,150" href="https://en.wikipedia.org/wiki/Rose" alt="About Page" title="rect">
+        
+        <!-- Circle hotspot linking to Google -->
+        <area shape="circle" coords="300,100,50" href="https://www.google.com" target="_blank" alt="Google" title="circle">
+    </map>
+</body>
+</html>

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<!--<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hyperlinks & Image Map</title>
+    <style type="text/css">
+        em {background-color:#8000ff; color: azure;}
+    </style>
+</head>
+<body>
+
+    <h1>Welcome to My Web Page</h1>
+    
+    <p>This webpage demonstrates different types of hyperlinks and an interactive image map with hotspots.</p>
+
+    <h2>Navigation</h2>
+    <ul>
+        <li><a href="about.html">Learn more about us</a></li>
+        <li><a href="https://www.google.com" target="_blank">Visit Google</a> (Opens in a new tab)</li>
+        <li><a href="mailto:someone@example.com">Contact Us via Email</a></li>
+    </ul>
+
+    <h2>Interactive Image Map</h2>
+    <p>Click on specific areas of the image below to navigate:</p>
+
+    <img src="/flower.jpg" usemap="#imagemap" alt="Clickable Image">
+
+    <map name="imagemap">
+         Rectangle hotspot linking to about.html 
+        <area shape="rect" coords="50,50,200,150" href="about.html" alt="About Page" title="rect">
+        
+        Circle hotspot linking to Google 
+        <area shape="circle" coords="300,100,50" href="https://www.google.com" target="_blank" alt="Google" title="circle">
+    </map>
+
+    <p>Try clicking on the rectangular and circular hotspots above to see where they lead!</p>
+
+
+
+
+
+
+
+<em>This is em</em>
+
+
+
+
+
+<section> <h2>About Us</h2> <p>We are a team of passionate developers...</p> </section>
+
+
+
+
+
+
+
+
+<head>
+<style>
+    div p {
+      background-color: lightgrey;
+    }
+    </style>
+    </head>
+    <body>
+    <h2>decendant Selector</h2>
+    <p>The decendant will be affected by the selector </p>
+    <div>
+      <p>I am in the div.</p>
+      <section>
+      <p>I am still in the div (inside a section element).</p>
+      </section>
+      <p>I am in the div.</p>
+    </div>
+    <p>outside the div.</p>
+
+    
+
+
+<head>
+<style>
+    p {
+      display: none;
+      background-color: yellow;
+      padding: 20px;
+    }
+    div {
+      background-color: green;
+      }
+    div:hover p {
+      display: block;
+    }
+    </style>
+    </head>
+    <body>
+    <h2> Pseudo class </h2>
+    div is a generic container element that does not carry any semantic meaning. It is mostly used for grouping related elements together and applying styling to them via
+    <div> CSS.
+      <br><p>Cascading Style Sheets</p>
+    </div>
+-->
+    
+
+
+<head>
+    <style type="text/css">
+        .mystyle{
+            font-size: 20px;
+            color: blue;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            background-color: darkgrey;
+        }
+        a.nodec{ text-decoration: none; color: lime; background-color: darkblue;}
+        h1:hover{color:pink; background-color: blue;}
+        a:hover{color:white; background-color: brown;}
+    </style>
+</head>
+<body class="mystyle">
+    <h1 class="mystyle">Cascading Style Sheets</h1>
+    <p class="mystyle">
+        <br>
+        This is a testing page for CSS
+    </p>
+    <a class="nodec" href="https://www.google.com">google</a>
+    <a href="https://www.instagram.com">insta</a>
+</body>
+</html>

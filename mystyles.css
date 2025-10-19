@@ -1,0 +1,12 @@
+.navbar{
+    background-color: aqua;
+}
+.navbar ul{
+    overflow: auto;
+}
+.navbar li{
+    list-style: none;
+    float: left;
+    padding: 20px;
+    margin: 10;
+}

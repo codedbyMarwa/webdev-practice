@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Working with JavaScript objects</h2>
+    <!--Object creation by object literal-->
+    <script>
+      student={rollnum:3,name:"Salman",marks:40}
+      document.write(student.rollnum+" "+student.name+" "+student.marks);
+    </script>
+    <p>My second object</p>
+    <script>
+        var myCar= new Object();
+        myCar.make="Ford";
+        myCar.model="Mustang";
+        myCar.year=1969;
+        document.write(myCar.make+" "+myCar.model+" "+myCar.year);
+    </script>
+    <br>
+    <p>my third object</p>
+    <script>
+        function emp(id, name, salary){
+            this.id=id;
+            this.name=name;
+            this.salary=salary;
+        }
+        e=new emp(103, "Shoaib Akhtar", 300000);
+        document.write(e.id+" "+e.name+" "+e.salary);
+    </script>
+    <br>
+    <h2>working with JS objects</h2>
+    <p>My first object</p>
+    <script>
+        var abc=confirm("are you my student?");
+        if(abc==true){
+            alert("yes");
+        }
+        else{
+            alert("visitor")
+        }
+    </script>
+    <script>
+        document.write("Navigator.appName is " +navigator.appCodeName);
+        document.write("Navigator.langauage is " +navigator.language);
+    </script>
+    <p>Display the number of URLs in the history list: </p>
+    <script>
+        document.write(history.length +"<br>");
+        document.write("navigator.appName is " +navigator.appName)
+        document.write("<br>" +screen.height);
+        document.write("<br>" +screen.width);
+    </script>
+</body>
+</html>

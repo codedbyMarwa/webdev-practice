@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Functions in JavaScript</h1><br><br>
+    <p>Now it will run a script having functions</p>
+    <script>
+        function myfunction(){
+            document.write("Welcome to the world of JavaScript")
+        }
+        myfunction();
+        function myfunc(){
+            var a=3;
+            var b=5;
+            return a*b;
+        }
+        document.write(myfunc());
+    </script>
+    <script>
+        function myfun(x){
+            var y=x*x;
+            document.write("The square of : ", x, " is ", y);
+        }
+        var x=window.prompt("Enter a numeric number ", "0");
+        myfun(x);
+        </script>
+<h1>Arrays </h1>
+<script>
+var ar3=[];
+ar3[0]=66;
+ar3[1]=77;
+x=ar3.length;
+document.write("The length of the array is: ", x,"<br>")
+let text = ar3.join(" and ");
+document.write("the Joined string array is" , text);
+</script></body>
+
+    </script>
+</body>
+</html>

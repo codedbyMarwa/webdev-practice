@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>
+        Enter your marks and you will get average
+    </p>
+    <script>
+        var mks, marks, subject;
+        var total=0;
+        subject=1;
+        while(subject<=6){
+            mks=window.prompt("Enter your marks", 0);
+            document.writeln("Marks in subject ", subject "are ", mks);
+            marks=parseInt(mks);
+            total=total+marks;
+            subject=subject+1;
+        }
+        document.writeln("Your total marks are", total);
+        document.writeln("and your average is ", total/6);
+    </script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Order Form</title>
+</head>
+<body>
+    <h2>Shopping Order Form</h2>
+    <form name="orderForm" method="post" action="submit_order.php">
+        
+        <fieldset>
+            <legend>Customer Information</legend>
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="customer_name" maxlength="50"><br><br>
+            
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="customer_email"><br><br>
+            
+            <label for="phone">Phone:</label>
+            <input type="tel" id="phone" name="customer_phone" pattern="[0-9]{4}-[0-9]{7}"><br><br>
+            
+            <label for="address">Shipping Address:</label><br>
+            <textarea id="address" name="customer_address" rows="4" cols="50"></textarea><br><br>
+        </fieldset>
+        
+        <fieldset>
+            <legend>Product Selection</legend>
+            <label for="product">Select Product:</label>
+            <select id="product" name="product">
+                <option value="laptop">Laptop</option>
+                <option value="phone">Smartphone</option>
+                <option value="headphones">Headphones</option>
+                <option value="watch">Smartwatch</option>
+            </select><br><br>
+            
+            <label>Choose Color:</label><br>
+            <input type="radio" name="color" value="black" checked> Black
+            <input type="radio" name="color" value="white"> White
+            <input type="radio" name="color" value="blue"> Blue<br><br>
+            
+            <label>Accessories:</label><br>
+            <input type="checkbox" name="accessories[]" value="charger"> Extra Charger
+            <input type="checkbox" name="accessories[]" value="case"> Protective Case
+            <input type="checkbox" name="accessories[]" value="earphones"> Wireless Earphones<br><br>
+        </fieldset>
+        
+        <fieldset>
+            <legend>Payment Details</legend>
+            <label for="payment">Payment Method:</label>
+            <select id="payment" name="payment_method">
+                <option value="credit_card">Credit Card</option>
+                <option value="paypal">PayPal</option>
+                <option value="bank_transfer">Bank Transfer</option>
+            </select><br><br>
+            
+            <label for="card">Card Number:</label>
+            <input type="password" id="card" name="card_number" maxlength="16"><br><br>
+        </fieldset>
+        
+        <fieldset>
+            <legend>Additional Information</legend>
+            <label for="date">Preferred Delivery Date:</label>
+            <input type="date" id="date" name="delivery_date"><br><br>
+            
+            <label for="time">Preferred Delivery Time:</label>
+            <input type="datetime-local" id="time" name="delivery_time"><br><br>
+            
+            <label for="file">Upload ID Proof (optional):</label>
+            <input type="file" id="file" name="id_proof"><br><br>
+        </fieldset>
+        
+        <input type="submit" value="Place Order">
+        <input type="reset" value="Reset Form">
+    </form>
+</body>
+</html>
